@@ -1,30 +1,12 @@
-const progress = document.querySelector(".reading-progress div");
-let progressFrame = 0;
-
-function updateProgress() {
-  if (progressFrame) return;
-  progressFrame = requestAnimationFrame(() => {
-    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-    const fraction = scrollable > 0 ? Math.min(1, window.scrollY / scrollable) : 0;
-    progress.style.transform = "scaleX(" + fraction + ")";
-    progressFrame = 0;
-  });
-}
-
-window.addEventListener("scroll", updateProgress, { passive: true });
-window.addEventListener("resize", updateProgress);
-window.addEventListener("load", updateProgress);
-updateProgress();
-
 const demo = document.querySelector("[data-demo]");
 const tabs = Array.from(demo.querySelectorAll("[role=tab]"));
 const viewLabel = document.getElementById("view-label");
 const markerLabel = document.getElementById("marker-label");
 
 const modes = {
-  vr: { view: "ВИРТУАЛЬНЫЙ СТЕНД", marker: "Точка осмотра" },
-  ar: { view: "РЕАЛЬНЫЙ СТЕНД + ПОДСКАЗКА", marker: "Крышка узла" },
-  mr: { view: "РЕАЛЬНЫЙ СТЕНД + ЦИФРОВАЯ МОДЕЛЬ", marker: "Модель узла" }
+  vr: { view: "Виртуальный стенд", marker: "Точка осмотра" },
+  ar: { view: "Реальный стенд с подсказкой", marker: "Корпус насоса" },
+  mr: { view: "Реальный стенд с цифровой моделью", marker: "Модель узла" }
 };
 
 function activateTab(activeTab) {
@@ -88,15 +70,3 @@ form.addEventListener("input", updateRoi);
 form.addEventListener("submit", event => event.preventDefault());
 updateRoi();
 
-const videoButton = document.querySelector("[data-load-video]");
-videoButton.addEventListener("click", () => {
-  const wrapper = videoButton.parentElement;
-  const iframe = document.createElement("iframe");
-  iframe.src = "https://www.youtube-nocookie.com/embed/" + wrapper.dataset.videoId + "?autoplay=1";
-  iframe.title = "Vision Picking at DHL — видео DHL";
-  iframe.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-  iframe.allowFullscreen = true;
-  iframe.referrerPolicy = "strict-origin-when-cross-origin";
-  wrapper.replaceChildren(iframe);
-  iframe.focus();
-});

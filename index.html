@@ -4,42 +4,30 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Мультимедийный лонгрид о том, как компании применяют VR, AR и MR в производстве, логистике, обслуживании и продажах.">
-  <meta name="theme-color" content="#101918">
+  <meta name="theme-color" content="#faf9f5">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Как бизнес использует VR, AR и MR">
   <meta property="og:description" content="Одна рабочая сцена в трёх режимах, кейсы BMW, DHL и IKEA и калькулятор окупаемости XR-пилота.">
-  <link rel="icon" type="image/png" href="assets/icon.png">
-  <link rel="preload" as="image" href="assets/hero.webp">
-  <link rel="stylesheet" href="style.css">
-  <script src="article.js" defer></script>
+  <link rel="preload" as="image" href="assets/vr-expo.webp">
+  <link rel="stylesheet" href="style.css?v=editorial">
+  <script src="article.js?v=editorial" defer></script>
   <title>Как бизнес использует VR, AR и MR — мультимедийный лонгрид</title>
 </head>
 <body>
   <a class="skip" href="#content">Перейти к статье</a>
-  <div class="reading-progress" aria-hidden="true"><div></div></div>
-  <header class="masthead" id="top">
-    <div class="masthead-inner">
-      <a class="brand" href="#top" aria-label="XR в бизнесе, к началу"><span class="brand-mark" aria-hidden="true"></span><span>XR в бизнесе</span></a>
-      <nav aria-label="Быстрые ссылки">
-        <a href="#contents">Оглавление</a>
-        <a href="#cases">Кейсы</a>
-        <a href="#sources">Источники <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
-  </header>
-
-  <section class="hero" aria-labelledby="main-title">
-    <img class="hero-image" src="assets/hero.webp" alt="" fetchpriority="high" width="1536" height="1024">
-    <div class="shell hero-inner">
-      <div class="hero-kicker"><span class="signal" aria-hidden="true"></span> Интернет-технологии · Лабораторная № 2</div>
-      <h1 id="main-title">Как бизнес<br>использует<br><span>VR, AR и MR</span></h1>
-      <p>От виртуальной сборочной линии до подсказки на складе. Где пространственные интерфейсы меняют рабочий процесс и как проверить их пользу.</p>
-      <a class="primary-link" href="#contents">Читать лонгрид <span aria-hidden="true">↓</span></a>
-      <div class="hero-credit">Алексей Зайцев <span aria-hidden="true">/</span> 2026</div>
-    </div>
-  </section>
-
   <main id="content">
+    <header class="article-header shell">
+      <div class="article-intro">
+        <p class="article-course">Интернет-технологии · Лабораторная работа № 2</p>
+        <h1 id="main-title">Как бизнес использует <span>VR, AR и MR</span></h1>
+        <p class="article-deck">От виртуальной сборочной линии до подсказки на складе. Где пространственные интерфейсы меняют рабочий процесс и как проверить их пользу.</p>
+        <p class="byline"><strong>Алексей Зайцев</strong> <span>МГТУ «СТАНКИН», 2026</span></p>
+      </div>
+      <figure class="cover">
+        <img src="assets/vr-expo.webp" alt="Два посетителя технологической выставки пробуют гарнитуры виртуальной реальности." fetchpriority="high" width="1280" height="852">
+        <figcaption>Демонстрация VR на технологической выставке. <a href="https://commons.wikimedia.org/wiki/File:Visitors_engage_with_virtual_reality_equipment_at_a_technology_expo.jpg">Фото Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
+      </figure>
+    </header>
     <div class="shell entry">
       <div class="entry-text">
         <p>Сборщик знакомится с будущим рабочим местом ещё до постройки линии. Комплектовщик видит номер нужной ячейки перед глазами. Покупатель проверяет, как кресло поместится у окна. За этими действиями стоят разные технологии и разные причины их использовать.</p>
@@ -48,12 +36,12 @@
       <nav class="contents" id="contents" aria-labelledby="contents-title">
         <h2 id="contents-title">Оглавление</h2>
         <ol>
-          <li><a href="#modes"><span>01</span> Где проходит граница между VR, AR и MR <b aria-hidden="true">↘</b></a></li>
-          <li><a href="#system"><span>02</span> Как устроена XR-система <b aria-hidden="true">↘</b></a></li>
-          <li><a href="#cases"><span>03</span> Четыре задачи для бизнеса <b aria-hidden="true">↘</b></a></li>
-          <li><a href="#pilot"><span>04</span> Как оценить пилот <b aria-hidden="true">↘</b></a></li>
-          <li><a href="#conclusion"><span>05</span> Выводы <b aria-hidden="true">↘</b></a></li>
-          <li><a href="#sources"><span>06</span> Источники <b aria-hidden="true">↘</b></a></li>
+          <li><a href="#modes">Где проходит граница между VR, AR и MR</a></li>
+          <li><a href="#system">Как устроена XR-система</a></li>
+          <li><a href="#cases">Четыре задачи для бизнеса</a></li>
+          <li><a href="#pilot">Как оценить пилот</a></li>
+          <li><a href="#conclusion">Выводы</a></li>
+          <li><a href="#sources">Источники</a></li>
         </ol>
       </nav>
     </div>
@@ -61,41 +49,40 @@
     <article aria-labelledby="main-title">
       <section id="modes" class="chapter shell">
         <header class="chapter-heading">
-          <span class="chapter-number">01 / Режимы</span>
           <h2>Где проходит граница между VR, AR и MR</h2>
           <p>Посмотрим на один учебный стенд в трёх режимах. У каждого своё отношение к реальному объекту.</p>
         </header>
 
-        <div class="demo" data-demo data-mode="vr">
+        <figure class="demo" data-demo data-mode="vr">
           <div class="demo-visual">
-            <img src="assets/bench.webp" width="1536" height="1024" loading="lazy" alt="На верстаке расположен учебный стенд с электродвигателем и насосом.">
+            <img src="assets/pump.webp" width="1280" height="853" loading="lazy" alt="Центробежный насос и соединённый с ним электродвигатель на общей раме.">
             <div class="demo-grid" aria-hidden="true"></div>
-            <span class="view-label" id="view-label">ВИРТУАЛЬНЫЙ СТЕНД</span>
+            <span class="view-label" id="view-label">Виртуальный стенд</span>
             <div class="demo-marker" aria-hidden="true"><span></span><i></i><b id="marker-label">Точка осмотра</b></div>
             <div class="demo-model" aria-hidden="true"></div>
           </div>
           <div class="demo-copy">
-            <span class="mono demo-label">Демонстрация · учебный стенд</span>
+            <h3 class="demo-title">Один стенд в трёх режимах</h3>
             <div class="demo-tabs" role="tablist" aria-label="Режим демонстрации">
               <button type="button" id="tab-vr" role="tab" aria-selected="true" aria-controls="panel-vr" data-mode="vr">VR</button>
               <button type="button" id="tab-ar" role="tab" aria-selected="false" aria-controls="panel-ar" data-mode="ar" tabindex="-1">AR</button>
               <button type="button" id="tab-mr" role="tab" aria-selected="false" aria-controls="panel-mr" data-mode="mr" tabindex="-1">MR</button>
             </div>
             <div class="demo-panel" id="panel-vr" role="tabpanel" aria-labelledby="tab-vr" tabindex="0">
-              <h3>Тренировка в симуляторе</h3>
+              <h4>Тренировка в симуляторе</h4>
               <p>Стенд и помещение моделируются целиком. Сотрудник учится отличать узлы и повторяет сценарий осмотра в виртуальной среде.</p>
             </div>
             <div class="demo-panel" id="panel-ar" role="tabpanel" aria-labelledby="tab-ar" tabindex="0" hidden>
-              <h3>Подсказка на объекте</h3>
-              <p>Сотрудник видит физический насос. Стрелка указывает на крышку, которую он должен идентифицировать по заданию.</p>
+              <h4>Подсказка на объекте</h4>
+              <p>Сотрудник видит физический насос. Метка указывает на корпус, который ему нужно найти по заданию.</p>
             </div>
             <div class="demo-panel" id="panel-mr" role="tabpanel" aria-labelledby="tab-mr" tabindex="0" hidden>
-              <h3>Модель в рабочем пространстве</h3>
-              <p>Рядом с физическим насосом закреплена цифровая модель узла. Её можно осмотреть с разных сторон и сопоставить с габаритами стенда.</p>
+              <h4>Модель в рабочем пространстве</h4>
+              <p>Рядом с физическим насосом показывается цифровая модель узла. Пространственная привязка помогает сопоставить её с габаритами оборудования.</p>
             </div>
-            <p class="demo-note">Браузерная иллюстрация · гарнитура не требуется</p>
           </div>
-        </div>
+          <figcaption>Браузерная иллюстрация на основе <a href="https://commons.wikimedia.org/wiki/File:Kreiselpumpe-Elektromotor.jpg">фото HopuWiki</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. В демонстрации добавлены сетка и метки.</figcaption>
+        </figure>
 
         <div class="prose">
           <h3>Что видит пользователь</h3>
@@ -128,15 +115,14 @@
       <section id="system" class="chapter system">
         <div class="shell">
           <header class="chapter-heading">
-            <span class="chapter-number">02 / Архитектура</span>
             <h2>Что должно работать за кадром</h2>
             <p>Устройство отслеживает движение, приложение строит сцену, корпоративные системы дают задания и хранят результаты.</p>
           </header>
           <ol class="pipeline" aria-label="Путь данных в XR-системе">
-            <li><span>01</span><strong>Датчики</strong><p>Камеры и инерциальные датчики уточняют положение и ориентацию.</p></li>
-            <li><span>02</span><strong>Устройство</strong><p>Клиент показывает сцену, обрабатывает действия и отслеживает качество привязки.</p></li>
-            <li><span>03</span><strong>Сервисы</strong><p>Каталог выдаёт модели нужной версии, сеанс синхронизирует участников.</p></li>
-            <li><span>04</span><strong>Учёт</strong><p>Система предприятия выдаёт задание, проверяет права и подтверждает операцию.</p></li>
+            <li><strong>Датчики</strong><p>Камеры и инерциальные датчики уточняют положение и ориентацию.</p></li>
+            <li><strong>Устройство</strong><p>Клиент показывает сцену, обрабатывает действия и отслеживает качество привязки.</p></li>
+            <li><strong>Сервисы</strong><p>Каталог выдаёт модели нужной версии, сеанс синхронизирует участников.</p></li>
+            <li><strong>Учёт</strong><p>Система предприятия выдаёт задание, проверяет права и подтверждает операцию.</p></li>
           </ol>
           <div class="prose">
             <h3>Почему метка остаётся на месте</h3>
@@ -161,12 +147,11 @@
 
       <section id="cases" class="chapter shell">
         <header class="chapter-heading">
-          <span class="chapter-number">03 / Практика</span>
           <h2>Четыре задачи для бизнеса</h2>
           <p>От проверки компоновки до выбора мебели. В каждом примере есть рабочее действие и показатель, который можно проверить.</p>
         </header>
         <nav class="case-nav" aria-label="Кейсы">
-          <a href="#bmw">Производство ↘</a><a href="#dhl">Склад ↘</a><a href="#service">Сервис ↘</a><a href="#ikea">Продажи ↘</a>
+          <a href="#bmw">Производство</a><a href="#dhl">Склад</a><a href="#service">Сервис</a><a href="#ikea">Продажи</a>
         </nav>
 
         <section class="case" id="bmw">
@@ -189,9 +174,9 @@
           <div class="case-layout">
             <header><span class="mono label">Логистика · DHL Supply Chain</span><h3>Найти товар с подсказкой в поле зрения</h3><p>Умные очки показывают задание, пока руки сотрудника заняты товаром. В 2019 году DHL сообщила о развёртывании новых устройств после пилотных внедрений.</p><a class="source" href="https://group.dhl.com/en/media-relations/press-releases/2019/dhl-supply-chain-deploys-latest-version-of-smart-glasses-worldwide.html">Публикация DHL ↗</a></header>
             <figure class="local-video">
-              <video controls playsinline preload="metadata" poster="assets/picking-poster.webp" aria-label="Как складское задание превращается в визуальную подсказку">
-                <source src="assets/picking.mp4" type="video/mp4">
-                <a href="assets/picking.mp4">Открыть файл видео</a>
+              <video controls muted playsinline preload="metadata" poster="assets/picking-preview.webp" aria-label="Как складское задание превращается в визуальную подсказку">
+                <source src="assets/picking-demo.mp4" type="video/mp4">
+                <a href="assets/picking-demo.mp4">Открыть файл видео</a>
               </video>
               <figcaption>Видеоразбор · типовая последовательность комплектации. Все шаги подписаны в кадре.</figcaption>
             </figure>
@@ -202,40 +187,12 @@
             <p>Рост скорости отбора может сопровождаться неожиданными трудностями. Например, часть штрихкодов плохо читается под углом, а строка подсказки обрезается в неудобной позе. На пилоте есть смысл записывать такие эпизоды, время повторных попыток, количество исправлений и случаи, когда сотрудник переключается на резервный терминал. На складе с разным ассортиментом сравнивают заказы сходной длины и сложности, распределённые по сопоставимым маршрутам.</p>
             <p>Когда очки выходят на смену, появляются новые обязанности: зарядить устройство, передать его другому сотруднику, обслужить ремни и проверить, видит ли пользователь подсказку поверх средств защиты. Их стоит включить в стоимость и регламент. Итоговый вопрос звучит так: может ли команда поддерживать темп и точность на протяжении всего рабочего периода?</p>
           </div>
-          <details class="media-details prose" data-external-video>
-            <summary>Посмотреть, как DHL тестировала умные очки</summary>
-            <div class="external-video" data-video-id="I8vYrAUb0BQ">
-              <button type="button" class="compact-button" data-load-video>Загрузить плеер YouTube</button>
-            </div>
-            <p class="small">Видео опубликовано DHL. <a href="https://www.youtube.com/watch?v=I8vYrAUb0BQ">Открыть на YouTube ↗</a></p>
-          </details>
+          <p class="prose video-source"><a class="source" href="https://www.youtube.com/watch?v=I8vYrAUb0BQ">Как DHL тестировала умные очки · оригинальный ролик на YouTube ↗</a></p>
         </section>
 
         <section class="case" id="service">
-          <div class="case-layout">
-            <header><span class="mono label">Обслуживание · модельный сценарий</span><h3>Показать деталь технику на расстоянии</h3><p>Видеосвязь даёт эксперту общий вид. Пространственная отметка уточняет, о какой детали идёт речь, когда оператор меняет ракурс.</p></header>
-            <figure class="audio-card" aria-labelledby="audio-title">
-              <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <span class="mono">Аудиосценка · оператор и эксперт</span>
-              <h4 id="audio-title">«О какой крышке идёт речь?»</h4>
-              <audio controls preload="metadata" aria-labelledby="audio-title"><source src="assets/service-dialogue.mp3" type="audio/mpeg"><a href="assets/service-dialogue.mp3">Открыть аудиофайл</a></audio>
-              <figcaption>Учебная реконструкция. Синтезированная озвучка.</figcaption>
-            </figure>
-          </div>
-          <div class="prose">
-            <details class="media-details transcript">
-              <summary>Прочитать расшифровку</summary>
-              <div class="transcript-body">
-                <p><strong>Оператор.</strong> На стенде две похожие крышки. Можете показать, о какой идёт речь?</p>
-                <p><strong>Эксперт.</strong> Я поставил отметку на крышку справа от бирки. Сравните номер на бирке с заданием и немного смените ракурс.</p>
-                <p><strong>Оператор.</strong> Номер совпадает. Я отошёл влево, а отметка осталась на той же крышке.</p>
-                <p><strong>Эксперт.</strong> Значит, мы смотрим на одну деталь. Откройте её карточку и проверьте, указана ли в ней нужная редакция схемы.</p>
-                <p><strong>Оператор.</strong> Схема открылась, но отметка пропала, когда я приблизил камеру.</p>
-                <p><strong>Эксперт.</strong> Тогда ещё раз сверим номер и общий вид. Пространственная подсказка помогает, пока сохраняется привязка к объекту.</p>
-                <p><strong>Оператор.</strong> Вижу общий вид. Отметка появилась, номер верный. Добавлю результат осмотра в карточку задания.</p>
-                <p><strong>Эксперт.</strong> Проверьте, что система подтвердила запись. Тогда в журнале сохранится и сам результат, и редакция схемы.</p>
-              </div>
-            </details>
+          <div class="prose service-case">
+            <header><span class="mono label">Обслуживание · модельный сценарий</span><h3>Показать деталь технику на расстоянии</h3></header>
             <p>При обслуживании задержка перед вызовом специалиста иногда дороже самого осмотра. Сначала полезно проверить, какую долю типовых случаев можно решить по телефону или видеосвязи. Пространственные аннотации дают дополнительную пользу там, где систематически возникает неоднозначность по месту, детали или направлению.</p>
             <p>Видеоканал показывает то, куда направлена камера. Аннотация полезна, если сохраняет связь с объектом при смене ракурса. При потере отслеживания её отмечают как неподтверждённую или скрывают. Оператор и эксперт сверяют маркировку, а дальнейшие действия идут по рабочему регламенту. При обрыве сети система сообщает, что последнее состояние больше не подтверждено сервером.</p>
             <p>Контрольная точка — карточка задания. Указатель, голосовая реплика и фото помогают разобраться в ситуации, а запись в системе фиксирует результат осмотра, время и редакцию схемы. Так следующему специалисту можно продолжить работу на основании проверенного результата. В пилоте сравниваются время ответа, простой и доля случаев, решённых без выезда, при схожей сложности обращений.</p>
@@ -246,8 +203,8 @@
           <div class="case-layout">
             <header><span class="mono label">Торговля · IKEA Kreativ</span><h3>Увидеть мебель в своей комнате</h3><p>В сервисе, представленном Ingka Group в 2022 году, покупатель мог отсканировать помещение, цифровым способом убрать часть предметов и разместить виртуальную мебель.</p><a class="source" href="https://www.ingka.com/newsroom/ikea-launches-new-ai-powered-experience-empowering-customers-to-create-lifelike-room-designs-2/">Публикация Ingka Group ↗</a></header>
             <figure class="case-figure">
-              <img src="assets/room.webp" width="1536" height="1024" alt="На экране телефона в свободном углу комнаты показано виртуальное кресло." loading="lazy">
-              <figcaption>Иллюстрация сценария пространственной примерки мебели.</figcaption>
+              <img src="assets/interior.webp" width="1280" height="854" alt="Гостиная с диваном, журнальным столиком и окном." loading="lazy">
+              <figcaption>Пример интерьера, для которого можно подобрать мебель. <a href="https://commons.wikimedia.org/wiki/File:Modern_living_room_with_stylish_furniture_and_a_view_of_the_outdoors_in_a_cozy_apartment_setting.jpg">Фото Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
             </figure>
           </div>
           <div class="prose">
@@ -262,7 +219,6 @@
       <section id="pilot" class="chapter pilot">
         <div class="shell">
           <header class="chapter-heading">
-            <span class="chapter-number">04 / Экономика внедрения</span>
             <h2>Как оценить пилот</h2>
             <p>Сначала описать рабочую операцию, потом сравнить результат с существующим способом и учесть полную стоимость.</p>
           </header>
@@ -316,7 +272,7 @@
       </section>
 
       <section id="conclusion" class="chapter shell conclusion">
-        <header class="chapter-heading"><span class="chapter-number">05 / Выводы</span><h2>Сначала задача, потом гарнитура</h2></header>
+        <header class="chapter-heading"><h2>Выводы</h2></header>
         <div class="takeaways">
           <div><span>VR</span><h3>Репетиция и проектирование</h3><p>Создаёт управляемую среду, где можно освоить операцию или осмотреть будущее рабочее место.</p></div>
           <div><span>AR</span><h3>Подсказка во время работы</h3><p>Показывает данные рядом с физическим объектом, когда они нужны сотруднику для действия.</p></div>
@@ -330,7 +286,7 @@
 
       <section id="sources" class="chapter sources">
         <div class="shell">
-          <header class="chapter-heading"><span class="chapter-number">06 / Библиография</span><h2>Источники</h2></header>
+          <header class="chapter-heading"><h2>Источники</h2></header>
           <div class="source-grid">
             <div>
               <h3>Научные исследования</h3>
@@ -363,11 +319,5 @@
       </section>
     </article>
   </main>
-  <footer>
-    <div class="shell footer-inner">
-      <div><strong>Как бизнес использует VR, AR и MR</strong><span>Алексей Зайцев · МГТУ «СТАНКИН» · 2026</span><span>Иллюстрации для обложки, стенда и примерки мебели созданы с помощью ImageGen.</span></div>
-      <a href="#top">Наверх <span aria-hidden="true">↑</span></a>
-    </div>
-  </footer>
 </body>
 </html>
