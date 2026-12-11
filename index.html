@@ -9,8 +9,8 @@
   <meta property="og:title" content="Как бизнес использует VR, AR и MR">
   <meta property="og:description" content="Одна рабочая сцена в трёх режимах, кейсы BMW, DHL и IKEA и калькулятор окупаемости XR-пилота.">
   <link rel="preload" as="image" href="assets/vr-expo.webp">
-  <link rel="stylesheet" href="style.css?v=editorial">
-  <script src="article.js?v=editorial" defer></script>
+  <link rel="stylesheet" href="style.css?v=minimal">
+  <script src="article.js?v=minimal" defer></script>
   <title>Как бизнес использует VR, AR и MR — мультимедийный лонгрид</title>
 </head>
 <body>
@@ -20,18 +20,15 @@
       <div class="article-intro">
         <p class="article-course">Интернет-технологии · Лабораторная работа № 2</p>
         <h1 id="main-title">Как бизнес использует <span>VR, AR и MR</span></h1>
-        <p class="article-deck">От виртуальной сборочной линии до подсказки на складе. Где пространственные интерфейсы меняют рабочий процесс и как проверить их пользу.</p>
         <p class="byline"><strong>Алексей Зайцев</strong> <span>МГТУ «СТАНКИН», 2026</span></p>
       </div>
       <figure class="cover">
         <img src="assets/vr-expo.webp" alt="Два посетителя технологической выставки пробуют гарнитуры виртуальной реальности." fetchpriority="high" width="1280" height="852">
-        <figcaption>Демонстрация VR на технологической выставке. <a href="https://commons.wikimedia.org/wiki/File:Visitors_engage_with_virtual_reality_equipment_at_a_technology_expo.jpg">Фото Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
       </figure>
     </header>
     <div class="shell entry">
       <div class="entry-text">
         <p>Сборщик знакомится с будущим рабочим местом ещё до постройки линии. Комплектовщик видит номер нужной ячейки перед глазами. Покупатель проверяет, как кресло поместится у окна. За этими действиями стоят разные технологии и разные причины их использовать.</p>
-        <p>Лонгрид опирается на реферат «Применение VR AR и MR в бизнесе» и рассматривает вопрос с позиции рабочего процесса. Что именно будет делать человек, откуда система возьмёт данные и по какому показателю можно судить о результате?</p>
       </div>
       <nav class="contents" id="contents" aria-labelledby="contents-title">
         <h2 id="contents-title">Оглавление</h2>
@@ -50,38 +47,34 @@
       <section id="modes" class="chapter shell">
         <header class="chapter-heading">
           <h2>Где проходит граница между VR, AR и MR</h2>
-          <p>Посмотрим на один учебный стенд в трёх режимах. У каждого своё отношение к реальному объекту.</p>
         </header>
 
         <figure class="demo" data-demo data-mode="vr">
           <div class="demo-visual">
             <img src="assets/pump.webp" width="1280" height="853" loading="lazy" alt="Центробежный насос и соединённый с ним электродвигатель на общей раме.">
             <div class="demo-grid" aria-hidden="true"></div>
-            <span class="view-label" id="view-label">Виртуальный стенд</span>
             <div class="demo-marker" aria-hidden="true"><span></span><i></i><b id="marker-label">Точка осмотра</b></div>
             <div class="demo-model" aria-hidden="true"></div>
           </div>
           <div class="demo-copy">
-            <h3 class="demo-title">Один стенд в трёх режимах</h3>
             <div class="demo-tabs" role="tablist" aria-label="Режим демонстрации">
               <button type="button" id="tab-vr" role="tab" aria-selected="true" aria-controls="panel-vr" data-mode="vr">VR</button>
               <button type="button" id="tab-ar" role="tab" aria-selected="false" aria-controls="panel-ar" data-mode="ar" tabindex="-1">AR</button>
               <button type="button" id="tab-mr" role="tab" aria-selected="false" aria-controls="panel-mr" data-mode="mr" tabindex="-1">MR</button>
             </div>
             <div class="demo-panel" id="panel-vr" role="tabpanel" aria-labelledby="tab-vr" tabindex="0">
-              <h4>Тренировка в симуляторе</h4>
-              <p>Стенд и помещение моделируются целиком. Сотрудник учится отличать узлы и повторяет сценарий осмотра в виртуальной среде.</p>
+              <h3>Тренировка в симуляторе</h3>
+              <p>Сотрудник осматривает узлы в виртуальной копии стенда.</p>
             </div>
             <div class="demo-panel" id="panel-ar" role="tabpanel" aria-labelledby="tab-ar" tabindex="0" hidden>
-              <h4>Подсказка на объекте</h4>
-              <p>Сотрудник видит физический насос. Метка указывает на корпус, который ему нужно найти по заданию.</p>
+              <h3>Подсказка на объекте</h3>
+              <p>Метка указывает на нужный узел реального насоса.</p>
             </div>
             <div class="demo-panel" id="panel-mr" role="tabpanel" aria-labelledby="tab-mr" tabindex="0" hidden>
-              <h4>Модель в рабочем пространстве</h4>
-              <p>Рядом с физическим насосом показывается цифровая модель узла. Пространственная привязка помогает сопоставить её с габаритами оборудования.</p>
+              <h3>Модель в рабочем пространстве</h3>
+              <p>Цифровая модель рядом с насосом позволяет сверить габариты.</p>
             </div>
           </div>
-          <figcaption>Браузерная иллюстрация на основе <a href="https://commons.wikimedia.org/wiki/File:Kreiselpumpe-Elektromotor.jpg">фото HopuWiki</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. В демонстрации добавлены сетка и метки.</figcaption>
         </figure>
 
         <div class="prose">
@@ -93,7 +86,7 @@
         </div>
 
         <figure class="continuum">
-          <figcaption><strong>Континуум реальности и виртуальности</strong><span>Схема по модели Милгрэма и Кисино</span></figcaption>
+          <figcaption>Континуум реальности и виртуальности</figcaption>
           <div class="continuum-band"><span>Смешанная реальность в широком смысле</span></div>
           <ol>
             <li><i></i><strong>Реальная среда</strong><span>Физические объекты</span></li>
@@ -116,7 +109,6 @@
         <div class="shell">
           <header class="chapter-heading">
             <h2>Что должно работать за кадром</h2>
-            <p>Устройство отслеживает движение, приложение строит сцену, корпоративные системы дают задания и хранят результаты.</p>
           </header>
           <ol class="pipeline" aria-label="Путь данных в XR-системе">
             <li><strong>Датчики</strong><p>Камеры и инерциальные датчики уточняют положение и ориентацию.</p></li>
@@ -148,51 +140,40 @@
       <section id="cases" class="chapter shell">
         <header class="chapter-heading">
           <h2>Четыре задачи для бизнеса</h2>
-          <p>От проверки компоновки до выбора мебели. В каждом примере есть рабочее действие и показатель, который можно проверить.</p>
         </header>
         <nav class="case-nav" aria-label="Кейсы">
           <a href="#bmw">Производство</a><a href="#dhl">Склад</a><a href="#service">Сервис</a><a href="#ikea">Продажи</a>
         </nav>
 
         <section class="case" id="bmw">
-          <div class="case-layout">
-            <header><span class="mono label">Производство · BMW Group</span><h3>Пройти по линии до её постройки</h3><p>В Регенсбурге виртуальное проектирование охватило 41 рабочий цикл и более 1 000 м² сборочной зоны. Сотрудники могли предварительно знакомиться с рабочими местами и операциями.</p><a class="source" href="https://newsroom.bmwgroup.com/global/innovative-3d-human-simulation-bmw-group-plant-regensburg-uses-virtual-tools-to-plan-assembly-processes-years-ahead-of-neue-klasse-series-launch/">Публикация BMW Group ↗</a></header>
-            <figure class="case-figure engineering">
-              <img src="assets/workcell.webp" width="1200" height="789" alt="Сцена виртуального планирования сборочного рабочего места." loading="lazy">
-              <figcaption>Виртуальная сборочная среда из отдельного исследования, не площадка BMW. © Hertwig, Brandewiede, Feufel, 2024. <a href="https://doi.org/10.3389/frvir.2024.1268780">Статья</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
-            </figure>
-          </div>
+          <header class="case-heading"><p class="case-label">BMW Group</p><h3>Пройти по линии до её постройки</h3></header>
+          <img class="case-media" src="assets/workcell.webp" width="1200" height="789" alt="Виртуальная сборочная среда из исследования Хертвига, Брандевиде и Фойфеля." loading="lazy">
           <div class="prose">
-            <p>Для будущей линии важны вопросы, которые плохо видны на плоском плане. Где лежит инструмент? Есть ли место, чтобы подойти к рабочей поверхности с другой стороны? Могут ли два человека выполнять разные действия одновременно? В натуральном масштабе проектировщик и будущий оператор видят одну сцену и могут обсуждать конкретный участок.</p>
+            <p>Где положить инструмент и хватит ли места двум сотрудникам у одного стола? Такие вопросы можно обсудить в VR до постройки линии. На заводе BMW Group в Регенсбурге виртуальная модель охватила 41 рабочий цикл и более 1 000 м² сборочной зоны. Проектировщики и будущие операторы могли осмотреть рабочие места в натуральном масштабе. <a class="source" href="https://newsroom.bmwgroup.com/global/innovative-3d-human-simulation-bmw-group-plant-regensburg-uses-virtual-tools-to-plan-assembly-processes-years-ahead-of-neue-klasse-series-launch/">Публикация BMW Group ↗</a></p>
             <p>VR также позволяет многократно повторить сценарий. Например, новичок осваивает порядок действий и расположение оборудования, затем инструктор сравнивает работу на реальном месте с инструкцией. Оценивать стоит перенос навыка. Правильный выбор элемента в симуляторе и правильная работа с физической деталью требуют разных навыков. Тактильное сопротивление инструмента или фактический вес предмета отдельно проверяются на оборудовании.</p>
-            <p>В полевом исследовании Хертвига, Брандевиде и Фойфеля 83 участника оценивали применение VR при проектировании рабочих систем в автомобильной отрасли. На готовность пользоваться инструментом влияли пригодность VR для задачи, удобство и взаимодействие профессиональных групп. Это отдельное исследование. Масштаб кейса BMW описывает охват проекта, а экономический эффект зависит от базового сценария и внутренних затрат компании. <a class="source" href="https://doi.org/10.3389/frvir.2024.1268780">Полевое исследование ↗</a></p>
+            <p>В полевом исследовании Хертвига, Брандевиде и Фойфеля 83 участника оценивали применение VR при проектировании рабочих систем в автомобильной отрасли. На готовность пользоваться инструментом влияли пригодность VR для задачи, удобство и взаимодействие профессиональных групп. Экономический эффект зависит от исходного процесса и внутренних затрат компании. <a class="source" href="https://doi.org/10.3389/frvir.2024.1268780">Полевое исследование ↗</a></p>
             <p>На пилоте фиксируют, сколько замечаний обнаружено до переустройства, сколько из них привело к изменению проекта и какие дефекты всё равно нашли после сборки. В учебной части сравнивают одинаковые контрольные операции, вводят критерии ошибок и повторяют проверку через время. Отдельно записывают часы подготовки тренажёра и обновления модели: при частых изменениях линии эта работа может стать существенной частью стоимости.</p>
           </div>
         </section>
 
         <section class="case" id="dhl">
-          <div class="case-layout">
-            <header><span class="mono label">Логистика · DHL Supply Chain</span><h3>Найти товар с подсказкой в поле зрения</h3><p>Умные очки показывают задание, пока руки сотрудника заняты товаром. В 2019 году DHL сообщила о развёртывании новых устройств после пилотных внедрений.</p><a class="source" href="https://group.dhl.com/en/media-relations/press-releases/2019/dhl-supply-chain-deploys-latest-version-of-smart-glasses-worldwide.html">Публикация DHL ↗</a></header>
-            <figure class="local-video">
-              <video controls muted playsinline preload="metadata" poster="assets/picking-preview.webp" aria-label="Как складское задание превращается в визуальную подсказку">
-                <source src="assets/picking-demo.mp4" type="video/mp4">
-                <a href="assets/picking-demo.mp4">Открыть файл видео</a>
-              </video>
-              <figcaption>Видеоразбор · типовая последовательность комплектации. Все шаги подписаны в кадре.</figcaption>
-            </figure>
-          </div>
+          <header class="case-heading"><p class="case-label">DHL Supply Chain</p><h3>Найти товар с подсказкой в поле зрения</h3></header>
+          <video class="case-media" controls muted playsinline preload="metadata" poster="assets/picking-preview.webp" aria-label="Как складское задание превращается в визуальную подсказку">
+            <source src="assets/picking-demo.mp4" type="video/mp4">
+            <a href="assets/picking-demo.mp4">Открыть файл видео</a>
+          </video>
           <div class="prose">
-            <p>Задание приходит из WMS, системы управления складом. Сотрудник получает адрес ячейки, идентификатор товара и количество. У ячейки сканируется код, затем сотрудник подтверждает комплектацию. Сервер регистрирует операцию. Если задание уже выполнено, синхронизация помогает избежать повторного отбора.</p>
+            <p>Умные очки считывают задание из WMS, системы управления складом, и показывают адрес ячейки, идентификатор товара и количество. У ячейки сотрудник сканирует код и подтверждает комплектацию. Сервер регистрирует операцию, чтобы избежать повторного отбора. В 2019 году DHL сообщила о развёртывании новых очков после пилотных проектов. <a class="source" href="https://group.dhl.com/en/media-relations/press-releases/2019/dhl-supply-chain-deploys-latest-version-of-smart-glasses-worldwide.html">Публикация DHL ↗</a></p>
             <p>Подсказка в очках может быть простой карточкой в поле зрения. Она уменьшает потребность постоянно смотреть на отдельный терминал. В случае пространственной AR к карточке добавляется привязка к конкретной ячейке или объекту. Термин <i>vision picking</i> охватывает применение визуальной подсказки, поэтому при сравнении устройств полезно уточнять, какой вариант использовался.</p>
             <p>Рост скорости отбора может сопровождаться неожиданными трудностями. Например, часть штрихкодов плохо читается под углом, а строка подсказки обрезается в неудобной позе. На пилоте есть смысл записывать такие эпизоды, время повторных попыток, количество исправлений и случаи, когда сотрудник переключается на резервный терминал. На складе с разным ассортиментом сравнивают заказы сходной длины и сложности, распределённые по сопоставимым маршрутам.</p>
             <p>Когда очки выходят на смену, появляются новые обязанности: зарядить устройство, передать его другому сотруднику, обслужить ремни и проверить, видит ли пользователь подсказку поверх средств защиты. Их стоит включить в стоимость и регламент. Итоговый вопрос звучит так: может ли команда поддерживать темп и точность на протяжении всего рабочего периода?</p>
           </div>
-          <p class="prose video-source"><a class="source" href="https://www.youtube.com/watch?v=I8vYrAUb0BQ">Как DHL тестировала умные очки · оригинальный ролик на YouTube ↗</a></p>
+          <p class="prose video-source"><a class="source" href="https://www.youtube.com/watch?v=I8vYrAUb0BQ">Видео DHL ↗</a></p>
         </section>
 
         <section class="case" id="service">
-          <div class="prose service-case">
-            <header><span class="mono label">Обслуживание · модельный сценарий</span><h3>Показать деталь технику на расстоянии</h3></header>
+          <header class="case-heading"><h3>Показать деталь технику на расстоянии</h3></header>
+          <div class="prose">
             <p>При обслуживании задержка перед вызовом специалиста иногда дороже самого осмотра. Сначала полезно проверить, какую долю типовых случаев можно решить по телефону или видеосвязи. Пространственные аннотации дают дополнительную пользу там, где систематически возникает неоднозначность по месту, детали или направлению.</p>
             <p>Видеоканал показывает то, куда направлена камера. Аннотация полезна, если сохраняет связь с объектом при смене ракурса. При потере отслеживания её отмечают как неподтверждённую или скрывают. Оператор и эксперт сверяют маркировку, а дальнейшие действия идут по рабочему регламенту. При обрыве сети система сообщает, что последнее состояние больше не подтверждено сервером.</p>
             <p>Контрольная точка — карточка задания. Указатель, голосовая реплика и фото помогают разобраться в ситуации, а запись в системе фиксирует результат осмотра, время и редакцию схемы. Так следующему специалисту можно продолжить работу на основании проверенного результата. В пилоте сравниваются время ответа, простой и доля случаев, решённых без выезда, при схожей сложности обращений.</p>
@@ -200,15 +181,10 @@
         </section>
 
         <section class="case" id="ikea">
-          <div class="case-layout">
-            <header><span class="mono label">Торговля · IKEA Kreativ</span><h3>Увидеть мебель в своей комнате</h3><p>В сервисе, представленном Ingka Group в 2022 году, покупатель мог отсканировать помещение, цифровым способом убрать часть предметов и разместить виртуальную мебель.</p><a class="source" href="https://www.ingka.com/newsroom/ikea-launches-new-ai-powered-experience-empowering-customers-to-create-lifelike-room-designs-2/">Публикация Ingka Group ↗</a></header>
-            <figure class="case-figure">
-              <img src="assets/interior.webp" width="1280" height="854" alt="Гостиная с диваном, журнальным столиком и окном." loading="lazy">
-              <figcaption>Пример интерьера, для которого можно подобрать мебель. <a href="https://commons.wikimedia.org/wiki/File:Modern_living_room_with_stylish_furniture_and_a_view_of_the_outdoors_in_a_cozy_apartment_setting.jpg">Фото Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
-            </figure>
-          </div>
+          <header class="case-heading"><p class="case-label">IKEA Kreativ</p><h3>Увидеть мебель в своей комнате</h3></header>
+          <img class="case-media" src="assets/interior.webp" width="1280" height="854" alt="Гостиная с диваном, журнальным столиком и окном." loading="lazy">
           <div class="prose">
-            <p>При покупке мебели есть два разных вопроса: уместится ли предмет и как он будет выглядеть рядом с уже имеющейся обстановкой. Трёхмерная сцена помогает сравнить варианты и точнее сформулировать выбор. Для этого важны надёжный масштаб, доступность моделей для нужных вариантов товара и понятные способы посмотреть габариты.</p>
+            <p>Уместится ли кресло рядом с диваном и как они будут выглядеть вместе? В IKEA Kreativ, запущенном в 2022 году, покупатель мог отсканировать комнату, убрать из цифровой копии часть обстановки и примерить новую мебель. Чтобы по такой сцене можно было сравнить варианты, нужны точный масштаб и модели с габаритами для каждого размера товара. <a class="source" href="https://www.ingka.com/newsroom/ikea-launches-new-ai-powered-experience-empowering-customers-to-create-lifelike-room-designs-2/">Публикация Ingka Group ↗</a></p>
             <p>Модель должна ссылаться на правильный артикул и соответствовать выбранному размеру, конфигурации и отделке. Если покупатель меняет размер кресла на экране, заказ должен получать тот же вариант. При изменении ассортимента устаревшие модели обновляют или скрывают. Для интерьера из нескольких товаров интерфейс может показать, где посмотреть детали и как вернуться к подбору.</p>
             <p>У магазина есть риск измерить удобную, но неполную метрику. Покупатель может провести в сцене пять минут из интереса, а решение о покупке принять позже по стандартному каталогу. Нужны показатели после взаимодействия: доля покупок, стоимость подготовки моделей, частота возвратов и их причины. При сопоставлении групп учитывают одинаковые цены, наличие, сезонность и товарные категории.</p>
             <p>Пример переносится и на B2B. Модель узла в цехе позволяет обсудить пространство для обслуживания, расположение проходов и стыков. Решение о покупке оборудования опирается на согласованные размеры и технические требования. Пространственный просмотр облегчает обсуждение, а контрольные измерения остаются частью приёмки.</p>
@@ -220,7 +196,6 @@
         <div class="shell">
           <header class="chapter-heading">
             <h2>Как оценить пилот</h2>
-            <p>Сначала описать рабочую операцию, потом сравнить результат с существующим способом и учесть полную стоимость.</p>
           </header>
           <div class="prose">
             <p>Начать можно с одной операции на одном участке. Например, новичок должен выполнить типовую сборочную задачу после инструктажа. В базовом варианте он изучает схему и наблюдает за инструктором. Во втором проходит виртуальный сценарий и получает ту же контрольную задачу на реальном оборудовании. Чтобы сравнение было содержательным, участники должны иметь сопоставимый опыт, а проверяющий — оценивать их по одинаковым критериям.</p>
@@ -247,9 +222,8 @@
           </div>
           <div class="calculator">
             <div class="calculator-intro">
-              <span class="mono">Калькулятор · учебные данные</span>
-              <h3>Окупается ли XR-пилот?</h3>
-              <p>Введите затраты и выгоду за один период. Суммы задаются в тысячах рублей.</p>
+              <h3>Калькулятор окупаемости</h3>
+              <p>Введите суммы за один период.</p>
               <p class="formula">ROI = (выгода − затраты) / затраты × 100%</p>
             </div>
             <form id="roi-form">
@@ -261,7 +235,7 @@
                 <div><span>Чистый эффект</span><output id="net-value" for="roi-cost roi-return">+200 тыс. ₽</output></div>
                 <div><span>ROI за период</span><output id="roi-value" for="roi-cost roi-return">+25%</output></div>
               </div>
-              <p id="calc-message">При этих вводных выгода покрывает затраты.</p>
+              <p id="calc-message" role="status"></p>
             </form>
           </div>
           <div class="prose">
@@ -273,12 +247,8 @@
 
       <section id="conclusion" class="chapter shell conclusion">
         <header class="chapter-heading"><h2>Выводы</h2></header>
-        <div class="takeaways">
-          <div><span>VR</span><h3>Репетиция и проектирование</h3><p>Создаёт управляемую среду, где можно освоить операцию или осмотреть будущее рабочее место.</p></div>
-          <div><span>AR</span><h3>Подсказка во время работы</h3><p>Показывает данные рядом с физическим объектом, когда они нужны сотруднику для действия.</p></div>
-          <div><span>MR</span><h3>Совмещение с пространством</h3><p>Помогает оценить взаимное расположение реального оборудования и виртуальных моделей.</p></div>
-        </div>
         <div class="prose">
+          <p>VR помогает отработать операцию в симуляторе, AR даёт подсказку во время работы, а MR позволяет сопоставить цифровую модель с реальным оборудованием.</p>
           <p>Примеры BMW, DHL и IKEA показывают, как разные компании используют пространственные интерфейсы в конкретных задачах. Для производства важен ранний осмотр рабочего места, для склада — доступ к заданиям во время отбора, для торговли — проверка товара в окружении. Для службы поддержки полезна возможность быстро указать на одну и ту же деталь.</p>
           <p>Масштабирование зависит от того, как XR встроен в предприятие. Устройство принимает актуальную модель и проверенное задание, сохраняет результат и сообщает об ошибках. Перед внедрением нужно измерить качество и скорость операции, оценить обновление контента и сравнить полную стоимость с подтверждённой пользой.</p>
         </div>
@@ -291,27 +261,36 @@
             <div>
               <h3>Научные исследования</h3>
               <ul>
-                <li><a href="https://doi.org/10.1162/pres.1997.6.4.355">Azuma. A Survey of Augmented Reality</a><span>Presence, 1997 · определение AR</span></li>
-                <li><a href="https://globals.ieice.org/en_transactions/information/10.1587/e77-d_12_1321/_p">Milgram, Kishino. A Taxonomy of Mixed Reality Visual Displays</a><span>IEICE, 1994 · континуум</span></li>
-                <li><a href="https://doi.org/10.3389/frvir.2021.647997">Skarbez, Smith, Whitton. Revisiting Milgram and Kishino’s Reality-Virtuality Continuum</a><span>Frontiers in Virtual Reality, 2021</span></li>
-                <li><a href="https://doi.org/10.3389/frvir.2024.1268780">Hertwig, Brandewiede, Feufel. Using virtual reality to support the design of work systems</a><span>Frontiers in Virtual Reality, 2024</span></li>
+                <li><a href="https://doi.org/10.1162/pres.1997.6.4.355">Azuma. A Survey of Augmented Reality (1997)</a></li>
+                <li><a href="https://globals.ieice.org/en_transactions/information/10.1587/e77-d_12_1321/_p">Milgram, Kishino. A Taxonomy of Mixed Reality Visual Displays (1994)</a></li>
+                <li><a href="https://doi.org/10.3389/frvir.2021.647997">Skarbez, Smith, Whitton. Revisiting Milgram and Kishino’s Reality-Virtuality Continuum (2021)</a></li>
+                <li><a href="https://doi.org/10.3389/frvir.2024.1268780">Hertwig, Brandewiede, Feufel. Using virtual reality to support the design of work systems (2024)</a></li>
               </ul>
             </div>
             <div>
               <h3>Экспертные материалы</h3>
               <ul>
-                <li><a href="https://www.oecd.org/en/publications/2024/05/oecd-digital-economy-outlook-2024-volume-1_d30a04c9/full-report/component-8.html">OECD. Virtual reality and its opportunities and risks</a><span>Анализ возможностей, ограничений и приватности</span></li>
-                <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API">MDN. WebXR Device API</a><span>Обзор веб-разработки для XR</span></li>
-                <li><a href="https://www.khronos.org/openxr/">Khronos Group. OpenXR</a><span>Интерфейс к XR-платформам</span></li>
-                <li><a href="https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260520-1">Eurostat. Larger enterprises used more e-business apps in 2025</a><span>Статистика цифровизации предприятий ЕС</span></li>
+                <li><a href="https://www.oecd.org/en/publications/2024/05/oecd-digital-economy-outlook-2024-volume-1_d30a04c9/full-report/component-8.html">OECD. Virtual reality and its opportunities and risks</a></li>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API">MDN. WebXR Device API</a></li>
+                <li><a href="https://www.khronos.org/openxr/">Khronos Group. OpenXR</a></li>
+                <li><a href="https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260520-1">Eurostat. Larger enterprises used more e-business apps in 2025</a></li>
               </ul>
             </div>
             <div>
               <h3>Практические кейсы</h3>
               <ul>
-                <li><a href="https://newsroom.bmwgroup.com/global/innovative-3d-human-simulation-bmw-group-plant-regensburg-uses-virtual-tools-to-plan-assembly-processes-years-ahead-of-neue-klasse-series-launch/">BMW Group. Innovative 3D human simulation</a><span>Виртуальная сборочная зона в Регенсбурге</span></li>
-                <li><a href="https://group.dhl.com/en/media-relations/press-releases/2019/dhl-supply-chain-deploys-latest-version-of-smart-glasses-worldwide.html">DHL Supply Chain. Smart Glasses Deployment</a><span>Подсказки для комплектации заказов</span></li>
-                <li><a href="https://www.ingka.com/newsroom/ikea-launches-new-ai-powered-experience-empowering-customers-to-create-lifelike-room-designs-2/">Ingka Group. Запуск IKEA Kreativ</a><span>Пространственная примерка мебели</span></li>
+                <li><a href="https://newsroom.bmwgroup.com/global/innovative-3d-human-simulation-bmw-group-plant-regensburg-uses-virtual-tools-to-plan-assembly-processes-years-ahead-of-neue-klasse-series-launch/">BMW Group. Innovative 3D human simulation</a></li>
+                <li><a href="https://group.dhl.com/en/media-relations/press-releases/2019/dhl-supply-chain-deploys-latest-version-of-smart-glasses-worldwide.html">DHL Supply Chain. Smart Glasses Deployment</a></li>
+                <li><a href="https://www.ingka.com/newsroom/ikea-launches-new-ai-powered-experience-empowering-customers-to-create-lifelike-room-designs-2/">Ingka Group. Запуск IKEA Kreativ</a></li>
+              </ul>
+            </div>
+            <div class="image-credits">
+              <h3>Иллюстрации</h3>
+              <ul>
+                <li><a href="https://commons.wikimedia.org/wiki/File:Visitors_engage_with_virtual_reality_equipment_at_a_technology_expo.jpg">Гарнитуры на выставке</a> — Shixart1985, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Кадр обрезан.</li>
+                <li><a href="https://commons.wikimedia.org/wiki/File:Kreiselpumpe-Elektromotor.jpg">Центробежный насос</a> — HopuWiki, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. В демонстрации добавлены сетка и метки.</li>
+                <li><a href="https://doi.org/10.3389/frvir.2024.1268780">Виртуальная сборочная среда</a> — Hertwig, Brandewiede, Feufel (2024), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+                <li><a href="https://commons.wikimedia.org/wiki/File:Modern_living_room_with_stylish_furniture_and_a_view_of_the_outdoors_in_a_cozy_apartment_setting.jpg">Гостиная</a> — Shixart1985, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Кадр обрезан.</li>
               </ul>
             </div>
           </div>

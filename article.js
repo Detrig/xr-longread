@@ -1,19 +1,17 @@
 const demo = document.querySelector("[data-demo]");
 const tabs = Array.from(demo.querySelectorAll("[role=tab]"));
-const viewLabel = document.getElementById("view-label");
 const markerLabel = document.getElementById("marker-label");
 
-const modes = {
-  vr: { view: "Виртуальный стенд", marker: "Точка осмотра" },
-  ar: { view: "Реальный стенд с подсказкой", marker: "Корпус насоса" },
-  mr: { view: "Реальный стенд с цифровой моделью", marker: "Модель узла" }
+const markers = {
+  vr: "Точка осмотра",
+  ar: "Корпус насоса",
+  mr: "Модель узла"
 };
 
 function activateTab(activeTab) {
   const mode = activeTab.dataset.mode;
   demo.dataset.mode = mode;
-  viewLabel.textContent = modes[mode].view;
-  markerLabel.textContent = modes[mode].marker;
+  markerLabel.textContent = markers[mode];
   for (const tab of tabs) {
     const selected = tab === activeTab;
     tab.setAttribute("aria-selected", selected);
@@ -61,9 +59,7 @@ function updateRoi() {
   const net = benefitInput.valueAsNumber - cost;
   netValue.textContent = number.format(net) + " тыс. ₽";
   roiValue.textContent = number.format(net / cost * 100) + "%";
-  if (net > 0) calcMessage.textContent = "При этих вводных выгода покрывает затраты.";
-  else if (net < 0) calcMessage.textContent = "При этих вводных выгода ниже затрат.";
-  else calcMessage.textContent = "Выгода равна затратам.";
+  calcMessage.textContent = "";
 }
 
 form.addEventListener("input", updateRoi);
